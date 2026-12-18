@@ -1,0 +1,12 @@
+
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+knowledgeai_chats.db
+*.db
+*.sqlite3
+*.pdf
+.DS_Store
